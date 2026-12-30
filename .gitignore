@@ -1,0 +1,18 @@
+# Node dependencies and generated frontend builds
+node_modules/
+dist/
+
+# Local environment files; keep the example file shareable
+.env*
+!.env.example
+
+# Python virtual environments and generated files
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local SQLite database and journals
+server/data/
+
+# Large local model weights
+server/model/best_model.pth
